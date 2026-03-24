@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Music</title>
+  <style>
+    body {
+      background: #0f0f0f;
+      color: white;
+      font-family: Arial;
+      text-align: center;
+    }
+    .container {
+      margin-top: 50px;
+    }
+    img {
+      width: 150px;
+      border-radius: 50%;
+    }
+    audio {
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>🎤 Your Artist Name</h1>
+    <p>Welcome to my official music website</p>
+
+    <img src="https://via.placeholder.com/150" alt="artist">
+
+    <h2>🔥 Latest Song</h2>
+    <audio controls>
+      <source src="song.mp3" type="audio/mpeg">
+    </audio>
+
+    <p>Follow me on Instagram</p>
+  </div>
+</body>
+</html>
